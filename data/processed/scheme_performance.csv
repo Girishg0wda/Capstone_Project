@@ -34,8 +34,8 @@ scheme_code,scheme_name,fund_house,start_date,end_date,latest_nav,cagr_pct,annua
 119250,DSP Large Cap Fund - Direct Plan - Growth,DSP Mutual Fund,2013-01-02,2026-07-02,507.652,11.72,12.74,16.59,0.376,0.471,-40.33,3322
 153612,BAJAJ FINSERV SMALL CAP FUND - DIRECT - GROWTH,Bajaj Finserv Mutual Fund,2025-07-22,2026-07-02,10.936,9.94,11.21,16.77,0.281,0.398,-16.22,231
 151165,360 ONE ELSS Tax Saver Nifty 50 Index Fund - Direct Plan - Growth,360 ONE Mutual Fund,2023-01-02,2026-07-02,13.72,9.36,10.0,12.67,0.276,0.381,-15.39,859
+120505,Axis Midcap Fund - Direct Plan - Growth,Axis Mutual Fund,2013-01-02,2026-07-02,140.84,18.8,11.2,31.35,0.15,0.106,-29.36,3329
+120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth Option,Axis Mutual Fund,2013-01-02,2026-07-02,109.4883,15.86,8.66,31.5,0.069,0.051,-33.51,3329
+120465,Axis Large Cap Fund - Direct Plan - Growth,Axis Mutual Fund,2013-01-02,2026-07-02,69.26,13.68,6.62,31.22,0.004,0.003,-30.1,3329
 153728,Bank of India Mid Cap Fund - Direct Plan Growth,Bank of India Mutual Fund,2025-08-25,2026-07-02,10.38,4.72,5.92,15.11,-0.038,-0.054,-12.49,208
 152783,BAJAJ FINSERV LARGE CAP FUND - DIRECT PLAN - GROWTH,Bajaj Finserv Mutual Fund,2024-08-23,2026-07-02,10.309,1.29,2.18,13.13,-0.329,-0.472,-16.95,457
-120465,Axis Large Cap Fund - Direct Plan - Growth,Axis Mutual Fund,2013-01-02,2026-07-02,69.26,13.68,inf,,,inf,-100.0,3329
-120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth Option,Axis Mutual Fund,2013-01-02,2026-07-02,109.4883,15.86,inf,,,inf,-100.0,3329
-120505,Axis Midcap Fund - Direct Plan - Growth,Axis Mutual Fund,2013-01-02,2026-07-02,140.84,18.8,inf,,,inf,-100.0,3329

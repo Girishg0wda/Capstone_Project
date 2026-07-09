@@ -1,0 +1,37 @@
+rank,scheme_code,scheme_name,fund_house,category,recommendation_score,cagr_pct,volatility_pct,sharpe_ratio,sortino_ratio,max_drawdown_pct,latest_nav
+1,147946,BANDHAN SMALL CAP FUND - DIRECT PLAN GROWTH,Bandhan Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),41.91,30.96,17.4,1.293,1.509,-24.34,55.382
+2,151895,Bajaj Finserv Flexi Cap Fund-Direct Plan-Growth,Bajaj Finserv Mutual Fund,Open Ended Schemes(Equity Scheme - Flexi Cap Fund),39.97,18.03,13.37,0.857,1.04,-17.53,16.141
+3,150212,BARODA BNP PARIBAS Mid Cap Fund - Direct Plan - Growth Option,Baroda BNP Paribas Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),38.88,19.09,14.59,0.856,1.059,-18.64,134.4675
+4,150817,Canara Robeco Mid Cap Fund- Direct Plan- Growth Option,Canara Robeco Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),38.33,19.98,15.11,0.883,1.097,-21.24,19.18
+5,125354,Axis Small Cap Fund - Direct Plan - Growth,Axis Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),38.23,22.77,14.77,1.055,1.219,-34.64,132.0
+6,151796,360 ONE FLEXICAP FUND-DIRECT PLAN- GROWTH,360 ONE Mutual Fund,Open Ended Schemes(Equity Scheme - Flexi Cap Fund),37.6,18.08,15.09,0.777,0.968,-18.12,16.5141
+7,150404,BANDHAN MIDCAP FUND - GROWTH - DIRECT PLAN,Bandhan Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),37.57,19.33,15.09,0.837,1.014,-22.71,19.836
+8,145678,BANK OF INDIA Small Cap Fund Direct Plan Growth,Bank of India Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),37.13,27.45,18.17,1.102,1.252,-32.37,61.93
+9,153201,BAJAJ FINSERV ELSS TAX SAVER FUND - DIRECT - GROWTH,Bajaj Finserv Mutual Fund,Open Ended Schemes(Equity Scheme - ELSS),36.99,13.11,13.35,0.529,0.745,-13.51,11.931
+10,150187,BARODA BNP PARIBAS LARGE CAP Fund - Direct Plan - Growth Option,Baroda BNP Paribas Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),36.77,13.34,12.95,0.555,0.736,-18.16,254.9123
+11,146196,Edelweiss Small Cap Fund - Direct Plan - Growth,Edelweiss Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),35.7,25.29,17.54,1.035,1.157,-37.09,52.537
+12,151165,360 ONE ELSS Tax Saver Nifty 50 Index Fund - Direct Plan - Growth,360 ONE Mutual Fund,Open Ended Schemes(Equity Scheme - ELSS),34.47,9.36,12.67,0.276,0.381,-15.39,13.72
+13,118989,HDFC Mid Cap Fund - Growth Option - Direct Plan,HDFC Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),34.41,20.37,15.68,0.877,1.036,-39.51,229.575
+14,146130,CANARA ROBECO SMALL CAP FUND - DIRECT PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),33.89,22.63,17.72,0.903,1.011,-36.18,44.98
+15,118533,Franklin India Mid Cap Fund - Direct - Growth,Franklin Templeton Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),33.75,18.12,15.39,0.764,0.919,-36.59,3154.7637
+16,148980,BANK OF INDIA Large Cap Fund Direct Plan Growth,Bank of India Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),33.07,12.42,14.74,0.447,0.554,-22.59,17.94
+17,119071,DSP Midcap Fund - Direct Plan - Growth,DSP Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),32.75,17.11,16.2,0.679,0.817,-32.72,173.033
+18,140228,Edelweiss Mid Cap Fund - Direct Plan - Growth Option,Edelweiss Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),32.56,20.65,17.28,0.822,0.965,-39.21,127.494
+19,119212,DSP Small Cap Fund - Direct Plan - Growth,DSP Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),32.13,21.45,16.6,0.891,1.04,-49.06,243.576
+20,141925,Axis Flexi Cap Fund - Direct Plan - Growth,Axis Mutual Fund,Open Ended Schemes(Equity Scheme - Flexi Cap Fund),31.94,13.97,15.47,0.521,0.629,-29.87,30.83
+21,119544,Aditya Birla Sun Life ELSS Tax Saver Fund - Growth - Direct Plan,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Equity Scheme - ELSS),31.81,13.87,14.71,0.537,0.654,-35.12,69.45
+22,118269,CANARA ROBECO LARGE CAP FUND - DIRECT PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),31.75,14.11,15.31,0.536,0.669,-32.56,71.89
+23,118617,Edelweiss Large Cap Fund - Direct Plan-Growth option,Edelweiss Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),31.38,14.05,15.17,0.536,0.653,-35.15,96.2
+24,118473,BANDHAN ELSS Tax Saver Fund - Direct Plan - Growth,Bandhan Mutual Fund,Open Ended Schemes(Equity Scheme - ELSS),31.17,16.68,15.72,0.669,0.804,-42.6,179.342
+25,120564,Aditya Birla Sun Life Flexi Cap Fund - Growth - Direct Plan,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Equity Scheme - Flexi Cap Fund),31.16,16.27,16.12,0.637,0.767,-38.59,2144.52
+26,152128,Baroda BNP Paribas Small Cap Fund - Direct Plan - Growth option,Baroda BNP Paribas Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),30.99,14.55,17.42,0.516,0.594,-25.0,14.3898
+27,119528,Aditya Birla Sun Life Large Cap Fund - Growth - Direct Plan,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),30.37,13.74,15.44,0.512,0.632,-37.66,573.05
+28,118479,BANDHAN Large Cap Fund-Direct Plan-Growth,Bandhan Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),30.05,13.01,15.65,0.462,0.584,-35.14,90.215
+29,119620,Aditya Birla Sun Life Midcap Fund - Growth - Direct Plan,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),29.98,16.48,16.21,0.646,0.774,-45.08,943.91
+30,118531,Franklin India Large Cap Fund- Direct - Growth,Franklin Templeton Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),29.35,12.18,15.57,0.417,0.53,-36.25,1124.4827
+31,152783,BAJAJ FINSERV LARGE CAP FUND - DIRECT PLAN - GROWTH,Bajaj Finserv Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),27.13,1.29,13.13,-0.329,-0.472,-16.95,10.309
+32,119250,DSP Large Cap Fund - Direct Plan - Growth,DSP Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),27.09,11.72,16.59,0.376,0.471,-40.33,507.652
+33,119556,Aditya Birla Sun Life Small Cap Fund - Growth - Direct Plan,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Equity Scheme - Small Cap Fund),26.72,16.88,17.2,0.638,0.753,-57.41,109.8705
+34,120505,Axis Midcap Fund - Direct Plan - Growth,Axis Mutual Fund,Open Ended Schemes(Equity Scheme - Mid Cap Fund),14.96,18.8,31.35,0.15,0.106,-29.36,140.84
+35,120503,Axis ELSS Tax Saver Fund - Direct Plan - Growth Option,Axis Mutual Fund,Open Ended Schemes(Equity Scheme - ELSS),12.42,15.86,31.5,0.069,0.051,-33.51,109.4883
+36,120465,Axis Large Cap Fund - Direct Plan - Growth,Axis Mutual Fund,Open Ended Schemes(Equity Scheme - Large Cap Fund),12.14,13.68,31.22,0.004,0.003,-30.1,69.26

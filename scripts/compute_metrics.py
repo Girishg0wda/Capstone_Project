@@ -24,16 +24,32 @@ def annual_volatility(daily_returns):
 
 
 def cagr(nav_series, date_series):
-    years = (date_series.iloc[-1] - date_series.iloc[0]).days / 365.25
+
+    start_nav = nav_series.iloc[0]
+    end_nav = nav_series.iloc[-1]
+
+    years = (
+        date_series.iloc[-1] - date_series.iloc[0]
+    ).days / 365.25
+
     if years <= 0:
         return np.nan
-    return (nav_series.iloc[-1] / nav_series.iloc[0]) ** (1 / years) - 1
+
+    if start_nav <= 0:
+        return np.nan
+
+    return (end_nav / start_nav) ** (1 / years) - 1
 
 
 def max_drawdown(nav):
+
+    nav = nav.replace(0, np.nan)
+
     running_max = nav.cummax()
-    dd = (nav / running_max) - 1
-    return dd.min()
+
+    drawdown = nav / running_max - 1
+
+    return drawdown.min()
 
 
 def main():
@@ -56,20 +72,25 @@ def main():
         if len(g) < 2:
             continue
 
-        returns = g["nav"].pct_change().dropna()
+        returns = (
+    g["nav"]
+    .pct_change()
+    .replace([np.inf, -np.inf], np.nan)
+    .dropna()
+)
 
         ann_ret = annual_return(returns)
         ann_vol = annual_volatility(returns)
 
         sharpe = np.nan
-        if ann_vol and not np.isnan(ann_vol):
+        if pd.notna(ann_vol) and ann_vol > 0:
             sharpe = (ann_ret - RISK_FREE_RATE) / ann_vol
 
         downside = returns[returns < 0]
         sortino = np.nan
         if len(downside):
             down_vol = downside.std() * np.sqrt(252)
-            if down_vol:
+            if pd.notna(down_vol) and down_vol > 0:
                 sortino = (ann_ret - RISK_FREE_RATE) / down_vol
 
         records.append({
@@ -88,7 +109,11 @@ def main():
             "trading_days": len(g)
         })
 
-    out = pd.DataFrame(records).sort_values("sharpe_ratio", ascending=False)
+    out = (
+    pd.DataFrame(records)
+      .replace([np.inf, -np.inf], np.nan)
+      .sort_values("sharpe_ratio", ascending=False)
+)
     out.to_csv(OUTPUT, index=False)
 
     print("=" * 70)
@@ -97,7 +122,19 @@ def main():
     print(f"Schemes processed : {len(out)}")
     print(f"Saved to          : {OUTPUT}")
     print()
-    print(out.head(10))
+    print(
+    out[
+        [
+            "scheme_name",
+            "cagr_pct",
+            "annual_volatility_pct",
+            "sharpe_ratio",
+            "sortino_ratio",
+            "max_drawdown_pct",
+            "trading_days"
+        ]
+    ].head(10)
+)
 
 
 if __name__ == "__main__":

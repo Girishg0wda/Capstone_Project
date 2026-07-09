@@ -112,7 +112,7 @@ def main():
         "latest_nav",
         "cagr_pct",
         "annual_return_pct",
-        "volatility_pct",
+        "annual_volatility_pct",
         "sharpe_ratio",
         "sortino_ratio",
         "max_drawdown_pct",

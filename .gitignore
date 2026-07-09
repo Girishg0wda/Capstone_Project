@@ -21,3 +21,15 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+.env/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+*.pbix
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
