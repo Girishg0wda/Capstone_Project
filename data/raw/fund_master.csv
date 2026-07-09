@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 scheme_code,isin_growth,isin_reinvestment,scheme_name,nav,nav_date,fund_house,category
 119551,INF209KA12Z1,INF209KA13Z9,Aditya Birla Sun Life Banking & PSU Debt Fund  - DIRECT - IDCW,106.7721,02-Jul-2026,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Debt Scheme - Banking and PSU Fund)
 119552,INF209K01YM2,-,Aditya Birla Sun Life Banking & PSU Debt Fund  - DIRECT - MONTHLY IDCW,117.5476,02-Jul-2026,Aditya Birla Sun Life Mutual Fund,Open Ended Schemes(Debt Scheme - Banking and PSU Fund)
@@ -14207,3 +14208,12 @@ scheme_code,isin_growth,isin_reinvestment,scheme_name,nav,nav_date,fund_house,ca
 121721,INF789F01WS4,INF789F01WT2,UTI Quarterly Interval Fund - III -Direct Plan - IDCW,11.1322,25-Mar-2025,UTI Mutual Fund,Close Ended Schemes(Income)
 110024,INF789F01HC9,-,UTI Quarterly Interval Fund - III -Regular Plan - Growth Option,30.4741,25-Mar-2025,UTI Mutual Fund,Close Ended Schemes(Income)
 110021,INF789F01HA3,INF789F01HB1,UTI Quarterly Interval Fund - III -Regular Plan - IDCW,11.0613,25-Mar-2025,UTI Mutual Fund,Close Ended Schemes(Income)
+=======
+amfi_code,fund_name,fund_house,category,sub_category,risk_grade
+125497,HDFC Top 100 Direct Growth,HDFC,Equity,Large Cap,Moderately High
+119551,SBI Bluechip Fund,SBI,Equity,Large Cap,Moderately High
+120503,ICICI Prudential Bluechip Fund,ICICI,Equity,Large Cap,Moderately High
+118632,Nippon India Large Cap Fund,Nippon,Equity,Large Cap,Moderately High
+120841,Kotak Bluechip Fund,Kotak,Equity,Large Cap,Moderately High
+119092,Axis Bluechip Fund,Axis,Equity,Large Cap,Moderately High
+>>>>>>> 5c0619b9d2b2b3e48758d8951ed8853af8da4a58

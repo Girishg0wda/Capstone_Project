@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 from pathlib import Path
@@ -127,3 +128,29 @@ def main():
 
 if __name__ == "__main__":
     main()
+=======
+import requests
+import pandas as pd
+import os
+
+os.makedirs("data/raw", exist_ok=True)
+
+scheme_code = "125497"
+
+url = f"https://api.mfapi.in/mf/{scheme_code}"
+
+response = requests.get(url)
+
+data = response.json()
+
+nav_df = pd.DataFrame(data["data"])
+
+print(nav_df.head())
+
+nav_df.to_csv(
+    "data/raw/hdfc_top100_nav.csv",
+    index=False
+)
+
+print("NAV data saved successfully!")
+>>>>>>> 5c0619b9d2b2b3e48758d8951ed8853af8da4a58

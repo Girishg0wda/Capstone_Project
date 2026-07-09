@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 -- Bluestock Mutual Fund Analytics - Star Schema
 
@@ -79,3 +80,13 @@ ON fact_transactions(scheme_code, date_id);
 
 CREATE INDEX idx_date_year_month
 ON dim_date(year, month);
+=======
+CREATE TABLE dim_fund (
+    amfi_code INTEGER PRIMARY KEY,
+    fund_name TEXT,
+    fund_house TEXT,
+    category TEXT,
+    sub_category TEXT,
+    risk_grade TEXT
+);
+>>>>>>> 5c0619b9d2b2b3e48758d8951ed8853af8da4a58
